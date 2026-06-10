@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peruri-ID RP Example</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f5; color: #333; }
+  .container { max-width: 700px; margin: 60px auto; padding: 0 20px; }
+  h1 { font-size: 1.5rem; margin-bottom: 8px; }
+  p.sub { color: #666; margin-bottom: 24px; }
+  .card { background: #fff; border-radius: 8px; padding: 24px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  .btn { display: inline-block; padding: 10px 24px; background: #1a73e8; color: #fff; border: none; border-radius: 6px; font-size: 1rem; cursor: pointer; text-decoration: none; }
+  .btn:hover { background: #1557b0; }
+  .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid #eee; }
+  th { color: #888; font-weight: 500; width: 160px; font-size: 0.85rem; }
+  td { font-size: 0.95rem; word-break: break-all; }
+  pre { background: #f8f8f8; padding: 12px; border-radius: 6px; overflow-x: auto; font-size: 0.85rem; }
+  .mode-select { padding: 6px 12px; border-radius: 6px; border: 1px solid #ccc; margin-right: 12px; font-size: 0.95rem; }
+  .btn-secondary { background: #666; }
+  .btn-secondary:hover { background: #555; }
+  .hidden { display: none; }
+  .actions .btn-secondary { margin-left: auto; padding: 6px 16px; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Peruri-ID RP Example</h1>
+  <p class="sub">End-to-end OIDC &amp; OAuth 2.0 demo</p>
+
+  <!-- Login Section -->
+  <div id="login-section" class="card">
+    <p style="margin-bottom:16px">Click below to start the SSO authentication flow.</p>
+    <label style="margin-right:8px">Mode:</label>
+    <select id="mode" class="mode-select">
+      <option value="identify">Identify</option>
+      <option value="easy">Easy Verify</option>
+      <option value="secure">Secure Verify</option>
+    </select>
+    <button id="login-btn" class="btn" onclick="startAuth()">Login with Peruri-ID</button>
+  </div>
+
+  <!-- Loading -->
+  <div id="loading-section" class="card hidden">
+    <p>Authenticating with Peruri-ID... Please wait.</p>
+  </div>
+
+  <!-- Error -->
+  <div id="error-section" class="card hidden" style="border-left: 4px solid #e53935;">
+    <p id="error-msg" style="color:#c62828;"></p>
+    <a href="/" class="btn" style="margin-top:12px;background:#666">Try Again</a>
+  </div>
+
+  <!-- Result -->
+  <div id="result-section" class="card hidden">
+    <div class="actions">
+      <h2 style="font-size:1.1rem;">Authentication Result</h2>
+      <a href="/logout" class="btn btn-secondary" id="logout-btn">Logout</a>
+    </div>
+    <table id="result-table"></table>
+  </div>
+
+  <!-- Raw Token -->
+  <div id="raw-section" class="card hidden">
+    <h2 style="margin-bottom:12px;font-size:1.1rem;">Raw Response</h2>
+    <pre id="raw-json"></pre>
+  </div>
+</div>
+
+<script>
+function startAuth() {
+  const mode = document.getElementById('mode').value;
+  const btn = document.getElementById('login-btn');
+  btn.disabled = true;
+  btn.textContent = 'Loading...';
+
+  fetch('/auth?mode=' + mode)
+    .then(r => r.json())
+    .then(data => {
+      if (data.auth_url) {
+        sessionStorage.setItem('session_id', data.session_id);
+        sessionStorage.setItem('state', data.state);
+        sessionStorage.setItem('token', data.token);
+        window.location.href = data.auth_url;
+      } else {
+        throw new Error('No auth_url in response');
+      }
+    })
+    .catch(err => {
+      btn.disabled = false;
+      btn.textContent = 'Login with Peruri-ID';
+      alert('Error: ' + err.message);
+    });
+}
+
+// On page load, check if returning from callback (has state in URL)
+window.addEventListener('DOMContentLoaded', () => {
+  const params = new URLSearchParams(window.location.search);
+  const state = params.get('state');
+
+  if (state) {
+    showSection('loading-section');
+    fetchResult(state);
+  }
+});
+
+function fetchResult(state) {
+  fetch('/api/sso/result?state=' + state)
+    .then(r => {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .then(data => {
+      hideAll();
+      document.getElementById('result-section').classList.remove('hidden');
+      document.getElementById('raw-section').classList.remove('hidden');
+      renderResult(data);
+      document.getElementById('raw-json').textContent = JSON.stringify(data, null, 2);
+      document.getElementById('logout-btn').href = '/logout?state=' + encodeURIComponent(state);
+      window.history.replaceState({}, '', '/');
+    })
+    .catch(err => {
+      document.getElementById('error-msg').textContent = 'Failed to get result: ' + err.message;
+      showSection('error-section');
+    });
+}
+
+function renderResult(data) {
+  const table = document.getElementById('result-table');
+  table.innerHTML = '';
+  for (const [key, value] of Object.entries(data)) {
+    const tr = document.createElement('tr');
+    const th = document.createElement('th');
+    const td = document.createElement('td');
+    th.textContent = key;
+    if (Array.isArray(value)) {
+      td.textContent = value.join(', ');
+    } else if (typeof value === 'object' && value !== null) {
+      td.textContent = JSON.stringify(value);
+    } else {
+      td.textContent = value || '-';
+    }
+    tr.appendChild(th);
+    tr.appendChild(td);
+    table.appendChild(tr);
+  }
+}
+
+function hideAll() {
+  document.querySelectorAll('.card').forEach(el => el.classList.add('hidden'));
+}
+
+function showSection(id) {
+  hideAll();
+  document.getElementById(id).classList.remove('hidden');
+}
+</script>
+</body>
+</html>
