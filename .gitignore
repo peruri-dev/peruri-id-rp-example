@@ -6,3 +6,8 @@
 *.p12
 *.pfx
 credentials*
+*.xcconfig
+xcuserdata/
+web/.astro/
+.DS_Store
+Pods/

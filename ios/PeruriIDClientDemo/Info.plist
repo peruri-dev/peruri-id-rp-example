@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>com.peruri.PeruriIDClientDemo</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>peruriid-client-rp</string>
+			</array>
+		</dict>
+	</array>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>peruriid-dev</string>
+	</array>
+	<key>ISSO_API_BASE_URL</key>
+	<string>$(ISSO_API_BASE_URL)</string>
+	<key>ISSO_BASE_URL</key>
+	<string>$(ISSO_BASE_URL)</string>
+	<key>ISSO_CALLBACK_URL</key>
+	<string>$(ISSO_CALLBACK_URL)</string>
+	<key>RP_CLIENT_ID</key>
+	<string>$(RP_CLIENT_ID)</string>
+	<key>RP_CALLBACK_SCHEME</key>
+	<string>$(RP_CALLBACK_SCHEME)</string>
+</dict>
+</plist>

@@ -1,0 +1,5 @@
+ISSO_BASE_URL = https://isso-server.example.com/api/
+ISSO_API_BASE_URL = https://peruri-api.example.com
+ISSO_CALLBACK_URL = https://isso-server.example.com/api/sso/callback
+RP_CLIENT_ID = client-id
+RP_CALLBACK_SCHEME = app-scheme

@@ -1,0 +1,784 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E11E9BEE88544EFAC023B7A /* Pods_PeruriIDClientDemo_PeruriIDClientDemoUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 740675D9F0B0D97C3C5FBD64 /* Pods_PeruriIDClientDemo_PeruriIDClientDemoUITests.framework */; };
+		B92B7309D8DE2F4856273AF9 /* Pods_PeruriIDClientDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9D77CD51E1E8A792D7DC4795 /* Pods_PeruriIDClientDemo.framework */; };
+		E772DAFB7D1E4276D4DF260E /* Pods_PeruriIDClientDemoTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 962338C5B3D6D686C4C89B5A /* Pods_PeruriIDClientDemoTests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		048067E92E5F0A82008948C5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 048067D32E5F0A81008948C5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 048067DA2E5F0A81008948C5;
+			remoteInfo = PeruriIDClientDemo;
+		};
+		048067F32E5F0A82008948C5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 048067D32E5F0A81008948C5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 048067DA2E5F0A81008948C5;
+			remoteInfo = PeruriIDClientDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		04806AB22E602584008948C5 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		048067DB2E5F0A81008948C5 /* PeruriIDClientDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PeruriIDClientDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		048067E82E5F0A82008948C5 /* PeruriIDClientDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PeruriIDClientDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		048067F22E5F0A82008948C5 /* PeruriIDClientDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PeruriIDClientDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B515966585691A90711BEA3 /* Pods-PeruriIDClientDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PeruriIDClientDemo.debug.xcconfig"; path = "Target Support Files/Pods-PeruriIDClientDemo/Pods-PeruriIDClientDemo.debug.xcconfig"; sourceTree = "<group>"; };
+		6EF539776732920B7C5C3D1C /* Pods-PeruriIDClientDemoTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PeruriIDClientDemoTests.release.xcconfig"; path = "Target Support Files/Pods-PeruriIDClientDemoTests/Pods-PeruriIDClientDemoTests.release.xcconfig"; sourceTree = "<group>"; };
+		740675D9F0B0D97C3C5FBD64 /* Pods_PeruriIDClientDemo_PeruriIDClientDemoUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PeruriIDClientDemo_PeruriIDClientDemoUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7B162F4981679BCABAEF1B44 /* Pods-PeruriIDClientDemoTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PeruriIDClientDemoTests.debug.xcconfig"; path = "Target Support Files/Pods-PeruriIDClientDemoTests/Pods-PeruriIDClientDemoTests.debug.xcconfig"; sourceTree = "<group>"; };
+		837BC2B19DD996233E0E2FD2 /* Pods-PeruriIDClientDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PeruriIDClientDemo.release.xcconfig"; path = "Target Support Files/Pods-PeruriIDClientDemo/Pods-PeruriIDClientDemo.release.xcconfig"; sourceTree = "<group>"; };
+		8C9C5DBFDAC122803DD3E6BF /* Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests.debug.xcconfig"; path = "Target Support Files/Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests/Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		95C83FE9A7DF5F2DB43ED529 /* Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests.release.xcconfig"; path = "Target Support Files/Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests/Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests.release.xcconfig"; sourceTree = "<group>"; };
+		962338C5B3D6D686C4C89B5A /* Pods_PeruriIDClientDemoTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PeruriIDClientDemoTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D77CD51E1E8A792D7DC4795 /* Pods_PeruriIDClientDemo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PeruriIDClientDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AABB0001CONFIGSXC /* Configs.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Configs.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		0420D1C72E6E87BD00AA7FA7 /* Exceptions for "PeruriIDClientDemo" folder in "PeruriIDClientDemo" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 048067DA2E5F0A81008948C5 /* PeruriIDClientDemo */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		0420D1C32E6E87BD00AA7FA7 /* PeruriIDClientDemo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				0420D1C72E6E87BD00AA7FA7 /* Exceptions for "PeruriIDClientDemo" folder in "PeruriIDClientDemo" target */,
+			);
+			path = PeruriIDClientDemo;
+			sourceTree = "<group>";
+		};
+		048067EB2E5F0A82008948C5 /* PeruriIDClientDemoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PeruriIDClientDemoTests;
+			sourceTree = "<group>";
+		};
+		048067F52E5F0A82008948C5 /* PeruriIDClientDemoUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PeruriIDClientDemoUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		048067D82E5F0A81008948C5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B92B7309D8DE2F4856273AF9 /* Pods_PeruriIDClientDemo.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		048067E52E5F0A82008948C5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E772DAFB7D1E4276D4DF260E /* Pods_PeruriIDClientDemoTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		048067EF2E5F0A82008948C5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E11E9BEE88544EFAC023B7A /* Pods_PeruriIDClientDemo_PeruriIDClientDemoUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		048067D22E5F0A81008948C5 = {
+			isa = PBXGroup;
+			children = (
+				AABB0001CONFIGSXC /* Configs.xcconfig */,
+				0420D1C32E6E87BD00AA7FA7 /* PeruriIDClientDemo */,
+				048067EB2E5F0A82008948C5 /* PeruriIDClientDemoTests */,
+				048067F52E5F0A82008948C5 /* PeruriIDClientDemoUITests */,
+				048067DC2E5F0A81008948C5 /* Products */,
+				CD90188D6EB87AB9F2B28A74 /* Pods */,
+				04806AA52E5F19C2008948C5 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		048067DC2E5F0A81008948C5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				048067DB2E5F0A81008948C5 /* PeruriIDClientDemo.app */,
+				048067E82E5F0A82008948C5 /* PeruriIDClientDemoTests.xctest */,
+				048067F22E5F0A82008948C5 /* PeruriIDClientDemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		04806AA52E5F19C2008948C5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9D77CD51E1E8A792D7DC4795 /* Pods_PeruriIDClientDemo.framework */,
+				740675D9F0B0D97C3C5FBD64 /* Pods_PeruriIDClientDemo_PeruriIDClientDemoUITests.framework */,
+				962338C5B3D6D686C4C89B5A /* Pods_PeruriIDClientDemoTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		CD90188D6EB87AB9F2B28A74 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				4B515966585691A90711BEA3 /* Pods-PeruriIDClientDemo.debug.xcconfig */,
+				837BC2B19DD996233E0E2FD2 /* Pods-PeruriIDClientDemo.release.xcconfig */,
+				8C9C5DBFDAC122803DD3E6BF /* Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests.debug.xcconfig */,
+				95C83FE9A7DF5F2DB43ED529 /* Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests.release.xcconfig */,
+				7B162F4981679BCABAEF1B44 /* Pods-PeruriIDClientDemoTests.debug.xcconfig */,
+				6EF539776732920B7C5C3D1C /* Pods-PeruriIDClientDemoTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		048067DA2E5F0A81008948C5 /* PeruriIDClientDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 048067FC2E5F0A82008948C5 /* Build configuration list for PBXNativeTarget "PeruriIDClientDemo" */;
+			buildPhases = (
+				0F2B312C3E16A4CA691AC115 /* [CP] Check Pods Manifest.lock */,
+				048067D72E5F0A81008948C5 /* Sources */,
+				048067D82E5F0A81008948C5 /* Frameworks */,
+				048067D92E5F0A81008948C5 /* Resources */,
+				04806AB22E602584008948C5 /* Embed Frameworks */,
+				4D304400192A420AD4D9C344 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				0420D1C32E6E87BD00AA7FA7 /* PeruriIDClientDemo */,
+			);
+			name = PeruriIDClientDemo;
+			productName = PeruriIDClientDemo;
+			productReference = 048067DB2E5F0A81008948C5 /* PeruriIDClientDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		048067E72E5F0A82008948C5 /* PeruriIDClientDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 048067FF2E5F0A82008948C5 /* Build configuration list for PBXNativeTarget "PeruriIDClientDemoTests" */;
+			buildPhases = (
+				2192524A2B4467266F1CCB63 /* [CP] Check Pods Manifest.lock */,
+				048067E42E5F0A82008948C5 /* Sources */,
+				048067E52E5F0A82008948C5 /* Frameworks */,
+				048067E62E5F0A82008948C5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				048067EA2E5F0A82008948C5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				048067EB2E5F0A82008948C5 /* PeruriIDClientDemoTests */,
+			);
+			name = PeruriIDClientDemoTests;
+			productName = PeruriIDClientDemoTests;
+			productReference = 048067E82E5F0A82008948C5 /* PeruriIDClientDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		048067F12E5F0A82008948C5 /* PeruriIDClientDemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 048068022E5F0A82008948C5 /* Build configuration list for PBXNativeTarget "PeruriIDClientDemoUITests" */;
+			buildPhases = (
+				2817C9F022264AA00AF86C1F /* [CP] Check Pods Manifest.lock */,
+				048067EE2E5F0A82008948C5 /* Sources */,
+				048067EF2E5F0A82008948C5 /* Frameworks */,
+				048067F02E5F0A82008948C5 /* Resources */,
+				ACD1343222C214EC8140EFFF /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				048067F42E5F0A82008948C5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				048067F52E5F0A82008948C5 /* PeruriIDClientDemoUITests */,
+			);
+			name = PeruriIDClientDemoUITests;
+			productName = PeruriIDClientDemoUITests;
+			productReference = 048067F22E5F0A82008948C5 /* PeruriIDClientDemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		048067D32E5F0A81008948C5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					048067DA2E5F0A81008948C5 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					048067E72E5F0A82008948C5 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 048067DA2E5F0A81008948C5;
+					};
+					048067F12E5F0A82008948C5 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 048067DA2E5F0A81008948C5;
+					};
+				};
+			};
+			buildConfigurationList = 048067D62E5F0A81008948C5 /* Build configuration list for PBXProject "PeruriIDClientDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 048067D22E5F0A81008948C5;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				04806AB32E604E15008948C5 /* XCRemoteSwiftPackageReference "JOSE-ECDH-ES-Swift" */,
+				04DB220D2E681AFB00F402C5 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 048067DC2E5F0A81008948C5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				048067DA2E5F0A81008948C5 /* PeruriIDClientDemo */,
+				048067E72E5F0A82008948C5 /* PeruriIDClientDemoTests */,
+				048067F12E5F0A82008948C5 /* PeruriIDClientDemoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		048067D92E5F0A81008948C5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		048067E62E5F0A82008948C5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		048067F02E5F0A82008948C5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0F2B312C3E16A4CA691AC115 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-PeruriIDClientDemo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		2192524A2B4467266F1CCB63 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-PeruriIDClientDemoTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		2817C9F022264AA00AF86C1F /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		4D304400192A420AD4D9C344 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PeruriIDClientDemo/Pods-PeruriIDClientDemo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PeruriIDClientDemo/Pods-PeruriIDClientDemo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-PeruriIDClientDemo/Pods-PeruriIDClientDemo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		ACD1343222C214EC8140EFFF /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests/Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests/Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests/Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		048067D72E5F0A81008948C5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		048067E42E5F0A82008948C5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		048067EE2E5F0A82008948C5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		048067EA2E5F0A82008948C5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 048067DA2E5F0A81008948C5 /* PeruriIDClientDemo */;
+			targetProxy = 048067E92E5F0A82008948C5 /* PBXContainerItemProxy */;
+		};
+		048067F42E5F0A82008948C5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 048067DA2E5F0A81008948C5 /* PeruriIDClientDemo */;
+			targetProxy = 048067F32E5F0A82008948C5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		048067FA2E5F0A82008948C5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AABB0001CONFIGSXC /* Configs.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9FY75G72RX;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		048067FB2E5F0A82008948C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AABB0001CONFIGSXC /* Configs.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9FY75G72RX;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		048067FD2E5F0A82008948C5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4B515966585691A90711BEA3 /* Pods-PeruriIDClientDemo.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9FY75G72RX;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PeruriIDClientDemo/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PeruriIdClientDemo;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peruri.PeruriIDClientDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		048067FE2E5F0A82008948C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 837BC2B19DD996233E0E2FD2 /* Pods-PeruriIDClientDemo.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9FY75G72RX;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PeruriIDClientDemo/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PeruriIdClientDemo;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peruri.PeruriIDClientDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		048068002E5F0A82008948C5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7B162F4981679BCABAEF1B44 /* Pods-PeruriIDClientDemoTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9FY75G72RX;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peruri.PeruriIDClientDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PeruriIDClientDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PeruriIDClientDemo";
+			};
+			name = Debug;
+		};
+		048068012E5F0A82008948C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6EF539776732920B7C5C3D1C /* Pods-PeruriIDClientDemoTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9FY75G72RX;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peruri.PeruriIDClientDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PeruriIDClientDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PeruriIDClientDemo";
+			};
+			name = Release;
+		};
+		048068032E5F0A82008948C5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8C9C5DBFDAC122803DD3E6BF /* Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9FY75G72RX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peruri.PeruriIDClientDemoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PeruriIDClientDemo;
+			};
+			name = Debug;
+		};
+		048068042E5F0A82008948C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 95C83FE9A7DF5F2DB43ED529 /* Pods-PeruriIDClientDemo-PeruriIDClientDemoUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9FY75G72RX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peruri.PeruriIDClientDemoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PeruriIDClientDemo;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		048067D62E5F0A81008948C5 /* Build configuration list for PBXProject "PeruriIDClientDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				048067FA2E5F0A82008948C5 /* Debug */,
+				048067FB2E5F0A82008948C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		048067FC2E5F0A82008948C5 /* Build configuration list for PBXNativeTarget "PeruriIDClientDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				048067FD2E5F0A82008948C5 /* Debug */,
+				048067FE2E5F0A82008948C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		048067FF2E5F0A82008948C5 /* Build configuration list for PBXNativeTarget "PeruriIDClientDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				048068002E5F0A82008948C5 /* Debug */,
+				048068012E5F0A82008948C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		048068022E5F0A82008948C5 /* Build configuration list for PBXNativeTarget "PeruriIDClientDemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				048068032E5F0A82008948C5 /* Debug */,
+				048068042E5F0A82008948C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		04806AB32E604E15008948C5 /* XCRemoteSwiftPackageReference "JOSE-ECDH-ES-Swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/bineshtj/JOSE-ECDH-ES-Swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.0.4;
+			};
+		};
+		04DB220D2E681AFB00F402C5 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+	};
+	rootObject = 048067D32E5F0A81008948C5 /* Project object */;
+}

@@ -6,13 +6,16 @@ Relying Party (RP) example application for Peruri ID SSO integration. Demonstrat
 
 - **`server/`** — Go backend serving the SSO callback and result page
 - **`web/`** — Astro (SSR) frontend serving the login page and API routes
+- **`ios/`** — iOS (Swift) native client demo using Peruri ID SDK for SSO integration
 
-Both apps can run independently — each implements the full SSO flow.
+All three implement the full SSO flow independently. The iOS client communicates directly with the ISSO services (configured via `Configs.xcconfig`), not the local Go server.
 
 ## Prerequisites
 
 - Go 1.26+
 - Node.js 22+
+- Xcode 16+ (iOS client only)
+- CocoaPods (iOS client only)
 - A running Peruri ID / SSO server
 
 ## Quick Start
@@ -60,6 +63,22 @@ npm run dev
 
 Listens on `http://localhost:3020` by default.
 
+### 4. Run the iOS client (Swift)
+
+```bash
+cd ios
+pod install
+open PeruriIDClientDemo.xcworkspace
+```
+
+The iOS app reads ISSO endpoint URLs and client credentials from `Configs.xcconfig` (via `Bundle.main`). To configure:
+
+```bash
+cp ios/Configs.xcconfig.sample ios/Configs.xcconfig
+```
+
+Edit `ios/Configs.xcconfig` with your environment's URLs and client ID.
+
 ## SSO Flow
 
 1. User clicks **Login** → redirected to Peruri ID authorization URL
@@ -89,6 +108,21 @@ Listens on `http://localhost:3020` by default.
 │   │   └── ...
 │   ├── .env.sample
 │   └── .gitignore
+├── ios/
+│   ├── PeruriIDClientDemo/
+│   │   ├── Core/
+│   │   │   └── SsoConfig.swift        # Reads config from xcconfig via Bundle.main
+│   │   ├── Data/API/
+│   │   │   └── SsoApi.swift            # Init SSO, get result, callback
+│   │   ├── UI/Screens/
+│   │   │   └── PeruriIdWebViewScreen.swift  # WebView SSO flow
+│   │   └── Info.plist                  # Custom URL scheme registration
+│   ├── Podfile
+│   ├── Podfile.lock
+│   ├── Configs.xcconfig.sample       # Template for ISSO URLs & client ID
+│   ├── PeruriIDClientDemo.xcodeproj/
+│   ├── PeruriIDClientDemo.xcworkspace/
+│   └── README_Integrasi_SSO_PeruriID.md
 ├── .gitignore
 └── README.md
 ```
