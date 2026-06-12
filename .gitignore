@@ -11,3 +11,4 @@ xcuserdata/
 web/.astro/
 .DS_Store
 Pods/
+android/secrets.properties

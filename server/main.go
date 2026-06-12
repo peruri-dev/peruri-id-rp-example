@@ -513,6 +513,92 @@ func (a *App) handleResult(w http.ResponseWriter, r *http.Request) {
 	json.NewEncoder(w).Encode(sess.Result)
 }
 
+// handleAuthMobile — used by Android example app (GET /api/sso/auth)
+func (a *App) handleAuthMobile(w http.ResponseWriter, r *http.Request) {
+	mode := r.URL.Query().Get("mode")
+	if mode == "" {
+		mode = "identify"
+	}
+
+	scope := "openid offline_access"
+	switch mode {
+	case "secure":
+		scope += " act:secure_verify nik name dob email phone peruri_id"
+	case "easy":
+		scope += " act:easy_verify nik name dob email phone peruri_id"
+	default:
+		scope += " act:identify nik name dob email phone peruri_id"
+	}
+
+	sessionID := uuid.New().String()
+	state, err := generateState()
+	if err != nil {
+		http.Error(w, "failed to generate state: "+err.Error(), 500)
+		return
+	}
+
+	verifier, challenge, err := generateCode()
+	if err != nil {
+		http.Error(w, "failed to generate PKCE: "+err.Error(), 500)
+		return
+	}
+
+	sess := &Session{
+		State:        state,
+		CodeVerifier: verifier,
+	}
+	a.store.Set(sessionID, sess, 15*time.Minute)
+	a.store.Set(state, sess, 15*time.Minute)
+
+	token, err := signSessionToken(sessionID, a.cfg.Secret)
+	if err != nil {
+		http.Error(w, "failed to sign token: "+err.Error(), 500)
+		return
+	}
+
+	authURL, err := url.Parse(a.cfg.ISSOAuthURL)
+	if err != nil {
+		http.Error(w, "invalid ISSO_AUTH_URL: "+err.Error(), 500)
+		return
+	}
+	q := authURL.Query()
+	q.Set("client_id", a.cfg.RPClientID)
+	q.Set("redirect_uri", a.cfg.RedirectURI)
+	q.Set("response_type", "code")
+	q.Set("state", state)
+	q.Set("scope", scope)
+	q.Set("code_challenge_method", "S256")
+	q.Set("code_challenge", challenge)
+	q.Set("ref_link", a.cfg.RefLink)
+	authURL.RawQuery = q.Encode()
+
+	w.Header().Set("Content-Type", "application/json")
+	json.NewEncoder(w).Encode(map[string]string{
+		"auth_url":   authURL.String(),
+		"session_id": sessionID,
+		"state":      state,
+		"token":      token,
+	})
+}
+
+// handleResultBySessionID — used by Android example app (GET /api/sso/result/{sessionId})
+func (a *App) handleResultBySessionID(w http.ResponseWriter, r *http.Request) {
+	sessionID := r.PathValue("sessionId")
+	if sessionID == "" {
+		http.Error(w, "missing sessionId in path", http.StatusBadRequest)
+		return
+	}
+
+	sess, ok := a.store.Get(sessionID)
+	if !ok {
+		http.Error(w, "session not found or expired", http.StatusNotFound)
+		return
+	}
+
+	w.Header().Set("Content-Type", "application/json")
+	json.NewEncoder(w).Encode(sess.Result)
+}
+
 func (a *App) handleLogout(w http.ResponseWriter, r *http.Request) {
 	state := r.URL.Query().Get("state")
 	if state == "" {
@@ -580,6 +666,9 @@ func main() {
 	mux.HandleFunc("GET /logout", app.handleLogout)
 	mux.HandleFunc("GET /api/sso/callback", app.handleCallback)
 	mux.HandleFunc("GET /api/sso/result", app.handleResult)
+	// Android example endpoints
+	mux.HandleFunc("GET /api/sso/auth", app.handleAuthMobile)
+	mux.HandleFunc("GET /api/sso/result/{sessionId}", app.handleResultBySessionID)
 
 	addr := fmt.Sprintf(":%d", cfg.Port)
 	log.Printf("Peruri-ID RP Example server listening on %s", addr)
